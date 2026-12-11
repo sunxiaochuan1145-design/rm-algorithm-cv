@@ -1,0 +1,17 @@
+header:
+  stamp:
+    sec: 1796475919
+    nanosec: 524467916
+  frame_id: camera
+image:
+  width: 640
+  height: 480
+  encoding: bgr8
+  step: 1920
+armors: 1
+- color: blue
+  center: [315.985, 370.829]
+  corner0: [125.21, 268.373]
+  corner1: [514.456, 303.975]
+  corner2: [506.522, 478.524]
+  corner3: [117.753, 432.443]
